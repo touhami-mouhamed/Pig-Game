@@ -8,12 +8,32 @@
 
 body {
     color: #f3f3f8;
-    background-image: linear-gradient(to left bottom, #FFC107, #a86500);
+    background: linear-gradient(135deg,
+            #d29e00,
+            #a83b00,
+            #be4f00);
     /* background-size: 60px 60px; */
     height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
+    animation: gradientMove 15s ease infinite;
+    background-size: 800% 800%;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+
 }
 
 .main-content {
@@ -53,7 +73,7 @@ h3 {
 
 .section-1 {
     color: #231901;
-    background-color: #ffb700;
+    background-color: #ffb700d9;
     transition: all 250ms ease-in;
 }
 
@@ -64,7 +84,7 @@ h3 {
 
 .section-2.on {
     color: #231901;
-    background-color: #ffb700;
+    background-color: #ffb700d9;
 }
 
 .section-2 {
@@ -102,15 +122,25 @@ h3 {
 
 .roll,
 .reset,
-.save {
-    padding: 5px 10px;
+.save,
+.match-result {
+    padding: 8px 16px;
     border-radius: 12px;
     font-size: 20px;
-    background-color: #a86500;
+    background-color: #a86500a3;
     cursor: pointer;
     width: fit-content;
     align-self: center;
     user-select: none;
+    transition: box-shadow 0.1s ease;
+}
+
+.roll:active,
+.reset:active,
+.save:active {
+
+    box-shadow: inset 0px 0px 10px rgba(0, 0, 0, 0.3);
+
 }
 
 .save {
@@ -148,9 +178,21 @@ h3 {
 
 
 .winner-tag {
+    opacity: 1;
     letter-spacing: 3px;
     font-size: 52px;
     position: absolute;
     top: 0;
     transform: translateY(150px);
+    transition: all 700ms ease-in-out;
+}
+
+.winner-tag.fade {
+    opacity: 0;
+}
+
+@media (max-width : 1000px) {
+    body {
+        background-image: linear-gradient(to left bottom, #a86500, #FFC107);
+    }
 }
