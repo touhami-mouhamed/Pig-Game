@@ -36,7 +36,8 @@ h3 {
     text-align: center;
 }
 
-.player-text {
+.player-text,
+.player-text2 {
 
     margin-block-end: 50px;
 }
@@ -143,4 +144,13 @@ h3 {
     100% {
         transform: rotateZ(360deg);
     }
+}
+
+
+.winner-tag {
+    letter-spacing: 3px;
+    font-size: 52px;
+    position: absolute;
+    top: 0;
+    transform: translateY(150px);
 }
