@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Bungee&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Rubik+Glitch&family=Young+Serif&display=swap');
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Lexend", sans-serif;
+}
+
+body {
+    color: #f3f3f8;
+    background-image: linear-gradient(to left bottom, #FFC107, #a86500);
+    /* background-size: 60px 60px; */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-content {
+    width: 1000px;
+    height: 600px;
+    /* background-color: #1e1e240e; */
+    display: grid;
+    align-items: stretch;
+    justify-items: center;
+    grid-template-columns: 1fr 1fr;
+
+}
+
+h2 {
+    font-size: 56px;
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+}
+
+.player-text {
+
+    margin-block-end: 50px;
+}
+
+.section-1,
+.section-2 {
+    padding-block: 80px;
+    display: grid;
+    grid-template-rows: auto auto 1fr;
+    height: 100%;
+    width: 500px;
+}
+
+.section-1 {
+    color: #231901;
+    background-color: #ffb700;
+    transition: all 250ms ease-in;
+}
+
+.section-1.off {
+    background-color: #fccd5e1b;
+    color: #fff2d293;
+}
+
+.section-2.on {
+    color: #231901;
+    background-color: #ffb700;
+}
+
+.section-2 {
+    background-color: #fccd5e1b;
+    color: #fff2d293;
+    transition: all 250ms ease-in;
+}
+
+
+.section-1 div {
+    justify-self: center;
+    align-self: flex-end;
+}
+
+.section-2 div {
+    justify-self: center;
+    align-self: flex-end;
+}
+
+.buttons {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+    padding-block: 60px;
+    gap: 30px;
+}
+
+
+
+.roll,
+.save {
+    justify-self: end;
+}
+
+.roll,
+.reset,
+.save {
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 20px;
+    background-color: #a86500;
+    cursor: pointer;
+    width: fit-content;
+    align-self: center;
+    user-select: none;
+}
+
+.save {
+    justify-self: end;
+
+}
+
+.dice {
+
+    margin-top: auto;
+    margin-bottom: auto;
+    align-self: center;
+}
+
+.dice i {
+    font-size: 150px;
+    color: #ffffff;
+    display: inline-block;
+    animation: slide 1s ease-out forwards;
+}
+
+@keyframes slide {
+    0% {
+        transform: rotateZ(0deg);
+    }
+
+    50% {
+        transform: rotateZ(360deg);
+    }
+
+    100% {
+        transform: rotateZ(360deg);
+    }
+}
