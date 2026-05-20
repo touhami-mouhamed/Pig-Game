@@ -15,6 +15,7 @@ body {
     /* background-size: 60px 60px; */
     height: 100vh;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     animation: gradientMove 15s ease infinite;
@@ -36,6 +37,10 @@ body {
 
 }
 
+h1 {
+    margin: 0;
+}
+
 .main-content {
     width: 1000px;
     height: 600px;
@@ -44,7 +49,7 @@ body {
     align-items: stretch;
     justify-items: center;
     grid-template-columns: 1fr 1fr;
-
+    margin-top: 15px;
 }
 
 h2 {
@@ -180,11 +185,13 @@ h3 {
 .winner-tag {
     opacity: 1;
     letter-spacing: 3px;
-    font-size: 52px;
-    position: absolute;
-    top: 0;
-    transform: translateY(150px);
+    font-size: clamp(2rem, 5vw, 52px);
+    /* position: fixed;
+    top: 150px; */
+
+    /* transform: translateY(0px); */
     transition: all 700ms ease-in-out;
+
 }
 
 .winner-tag.fade {
